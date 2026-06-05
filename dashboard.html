@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BloomReads</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- App Title -->
+    <h1 class="app-title">🌸 BloomReads 🌸</h1>
+
+    <!-- Add Book Card -->
+    <div class="add-book-card">
+        <h3>Add a New Book</h3>
+        <form id="bookForm" class="book-form">
+            <input id="title" placeholder="Book Title" required>
+            <input id="author" placeholder="Author Name" required>
+            <select id="status">
+                <option value="reading">Reading</option>
+                <option value="completed">Completed</option>
+            </select>
+            <button type="submit">Add Book</button>
+        </form>
+    </div>
+
+    <!-- Books Section -->
+    <h3 class="section-title">Your Reading Journey 📚</h3>
+    <div id="bookList" class="book-list"></div>
+
+    <!-- Logout Button -->
+    <div class="logout-container">
+        <button onclick="logout()" class="logout-btn">Logout</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
